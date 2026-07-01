@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6q0062/m/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  markers:
+  - {type: 卷, offset: 0, content: 卷一上, id: KR6q0062_M_000-mulu-1, 'n': 1a}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大慧普覺禪師普說
+  edition:
+    short: m
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/M/M59/M59n1540.xml
+    old_id: M59n1540
+hash: sha256:bc89e7a275a91db896542f0e402788856cac66ee255d1713310146f638337f53
