@@ -8,13 +8,13 @@ body:
   hash: sha256:e2e3330e3bfe754245b2e403de00689b917e22cf8832f349832340c77b9183a5
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大慧普覺禪師普說下, id: KR6q0062_M_5b-juan-start, juan_n: 5b, jhead: 大慧普覺禪師普說下}
-  - {type: 其他, offset: 0, content: 傅經幹請普說, id: KR6q0062_M_5b-mulu-1, level: '2'}
-  - {type: 其他, offset: 2447, content: 悅禪人請普說, id: KR6q0062_M_5b-mulu-2, level: '2'}
-  - {type: 其他, offset: 5134, content: 禮侍者斷七請普說, id: KR6q0062_M_5b-mulu-3, level: '2'}
-  - {type: 其他, offset: 8080, content: 新淦縣眾官請普說, id: KR6q0062_M_5b-mulu-4, level: '2'}
-  - {type: 其他, offset: 9425, content: 錢計議請普說, id: KR6q0062_M_5b-mulu-5, level: '2'}
-  - {type: 其他, offset: 11688, content: 鄭成忠請普說, id: KR6q0062_M_5b-mulu-6, level: '2'}
-  - {type: 其他, offset: 13757, content: 孟郡王請普說, id: KR6q0062_M_5b-mulu-7, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 傅經幹請普說, id: KR6q0062_M_5b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2447, content: 悅禪人請普說, id: KR6q0062_M_5b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5134, content: 禮侍者斷七請普說, id: KR6q0062_M_5b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8080, content: 新淦縣眾官請普說, id: KR6q0062_M_5b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9425, content: 錢計議請普說, id: KR6q0062_M_5b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11688, content: 鄭成忠請普說, id: KR6q0062_M_5b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13757, content: 孟郡王請普說, id: KR6q0062_M_5b-mulu-7, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 14687, content: 大慧普覺禪師普說, id: KR6q0062_M_5b-juan-end, juan_n: 5b, jhead: 大慧普覺禪師普說}
 metadata:
   title: 大慧普覺禪師普說
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/M/M59/M59n1540.xml
     old_id: M59n1540
-hash: sha256:bdf7f17dcea92306ae3c6c0930e464ab64e49d61dcc6737ef5b0534cd4aa1565
+hash: sha256:387f802687a996f9d3c7357fa3a0aeb8882179c6a6fbb7f403e8ddb81a76f35f

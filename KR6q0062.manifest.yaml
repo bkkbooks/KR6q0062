@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6q0062/v1
 canonical_location: https://kanripo.org/bkk/KR6q0062/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 大慧普覺禪師普說
   identifiers:
-    alt_id:
-    - M059n1540
+    krp: KR6q0062
+    cbeta: M59n1540
+    cbeta_old_id: M59n1540
+    authorityid: CA0008264
+    json_key: M1540
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/M/M59/M59n1540.xml
@@ -15,1209 +18,497 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 卍正
-  label: 卍正
-  source_xml_id: wit.orig
-- short: M
+- {short: 卍正, label: 卍正, source_xml_id: wit.orig}
 assets:
   parts:
-  - {seq: 0, filename: KR6q0062_000.yaml, hash: 'sha256:bc89e7a275a91db896542f0e402788856cac66ee255d1713310146f638337f53'}
-  - {seq: 2, filename: KR6q0062_002.yaml, hash: 'sha256:d51b710993b6a47b5b62b2b09531eef7cb87b20a2bfba53ba6bb940390fc9b86'}
-  - {seq: 3, filename: KR6q0062_003.yaml, hash: 'sha256:c39c2b17b6b690129d8d5887ec99e51b3b2617caa2dd51e466012a21cca2dec8'}
-  - {seq: 2, filename: KR6q0062_002.yaml, hash: 'sha256:d51b710993b6a47b5b62b2b09531eef7cb87b20a2bfba53ba6bb940390fc9b86'}
-  - {seq: 3, filename: KR6q0062_003.yaml, hash: 'sha256:c39c2b17b6b690129d8d5887ec99e51b3b2617caa2dd51e466012a21cca2dec8'}
-  - {seq: 4, filename: KR6q0062_004.yaml, hash: 'sha256:16c9ba49a9df160ce04b2f5a91542d2d43b77f3c6c2e1376f531b37b17138df5'}
-  - {seq: 7, filename: KR6q0062_007.yaml, hash: 'sha256:8172a56c975d84409052ed4170581c9bc1f517bedd53db623af3b218ef3aa541'}
-  - {seq: 8, filename: KR6q0062_008.yaml, hash: 'sha256:0aad1db866cf32a315a95451433ca777fc3347dcdb98225869dfc723835e4489'}
+  - {seq: 0, filename: KR6q0062_000.yaml, hash: 'sha256:c9a7b3a909b74c4c178c23e6bb4d1c0c3dbb3f6f5dee2f6dfe3e77763c6f0d11'}
+  - {seq: 2, filename: KR6q0062_002.yaml, hash: 'sha256:9672ca6aa2eb3dbca45e35ffd8b5b505cf203af07fca0583ad93c031c424b451'}
+  - {seq: 3, filename: KR6q0062_003.yaml, hash: 'sha256:fa1a48bf799ab666bceeeed6e3918deaebb4416471ee1af2b6d6f41cc376dc45'}
+  - {seq: 4, filename: KR6q0062_004.yaml, hash: 'sha256:c07b5e174e1d94ebbf07afa41a4c3bff8a75ff15adcb026531e52d960b939303'}
+  - {seq: 5, filename: KR6q0062_005.yaml, hash: 'sha256:4e4f7860aa147d4fdb70bc9866adaf3cb510b414053f5ec03f19b84c1c87f008'}
+  - {seq: 6, filename: KR6q0062_006.yaml, hash: 'sha256:8ec3566a0f69df735a5d3d2ad1bf54ff53ccc3d33f4b7fe8788d4cd5aae2970b'}
+  - {seq: 7, filename: KR6q0062_007.yaml, hash: 'sha256:37991042bf39c274bee6e2aa8ad71b0d833d35b118e3181229c17cbb04fe8fb9'}
+  - {seq: 8, filename: KR6q0062_008.yaml, hash: 'sha256:387f802687a996f9d3c7357fa3a0aeb8882179c6a6fbb7f403e8ddb81a76f35f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0062_000.markers.yaml, hash: 'sha256:ea73df98f9184aedb690d723328249bdf1e1bbd124c1223c808aec2d350ef9a7'}
-  - {seq: 2, role: markers, filename: assets/KR6q0062_002.markers.yaml, hash: 'sha256:634f015e29c894161553f7651f7ba687b9d7b7dc469d3520861d0f4e335dfd2f'}
-  - {seq: 3, role: markers, filename: assets/KR6q0062_003.markers.yaml, hash: 'sha256:1e287844851d787d3888a870c4ccff806f95a3ebe64483514072b6cb964eaa27'}
-  - {seq: 4, role: markers, filename: assets/KR6q0062_004.markers.yaml, hash: 'sha256:802c61a06423ff4a1986abd6f8bf6ad2c4208908a9c9b4b1dd9e7d1e71db89bf'}
-  - {seq: 7, role: markers, filename: assets/KR6q0062_007.markers.yaml, hash: 'sha256:dfd41476a0415c5a886350366cb1c41af3da1ac83c3b453e041de53cd7c34464'}
-  - {seq: 8, role: markers, filename: assets/KR6q0062_008.markers.yaml, hash: 'sha256:71e3dd40b9f977f1cff481a1ae6298854cc1ce46db54564b45c2d150749276ec'}
+  - {seq: 0, role: markers, filename: assets/KR6q0062_000.markers.yaml, hash: 'sha256:52071d0d53a694c5c7825b5d51b7d03abf0d21df765f688f18c378083b312c33'}
+  - {seq: 2, role: markers, filename: assets/KR6q0062_002.markers.yaml, hash: 'sha256:a8be625716b394fb12e322b2a335e9ac87ca5fa00c5a25675ffa47e15ba92bd9'}
+  - {seq: 3, role: markers, filename: assets/KR6q0062_003.markers.yaml, hash: 'sha256:77aea79e903d17e3bc0db9507761812c42fa984f5dfb1e3b2537683f9c1319d5'}
+  - {seq: 4, role: markers, filename: assets/KR6q0062_004.markers.yaml, hash: 'sha256:107b3290b69608fa431003922f0871280fafa16327e81b536595d895fd55c5cb'}
+  - {seq: 5, role: markers, filename: assets/KR6q0062_005.markers.yaml, hash: 'sha256:a3d2476c28d17685f123b791826f0ec8cf0190b383cd10101306f77cf364083f'}
+  - {seq: 6, role: markers, filename: assets/KR6q0062_006.markers.yaml, hash: 'sha256:f555289871dd832dd72d4ef0e589e46227f571afb5d5e013f1ce74f9c94d1981'}
+  - {seq: 7, role: markers, filename: assets/KR6q0062_007.markers.yaml, hash: 'sha256:62cf07217dafa0edee5339cd77dd783b2af19ec4bc16026bfc2af1b7233eacb9'}
+  - {seq: 8, role: markers, filename: assets/KR6q0062_008.markers.yaml, hash: 'sha256:3af88b033b68f2c0435151f9a71ebec776024d8bcb0cf354be0b025b0cec7e2f'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6q0062_M_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6q0062_M_000-mulu-1, span: [front, 0, 0]}
   label: 卷一上
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_1a-juan-start
-    span:
-    - body
-    - 0
-    - 16165
+- ref: {seq: 2, marker_id: KR6q0062_M_1a-juan-start, span: [body, 0, 16165]}
   label: 大慧普覺禪師普說
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_1a-mulu-1
-    span:
-    - body
-    - 13
-    - 13
+- ref: {seq: 2, marker_id: KR6q0062_M_1a-mulu-1, span: [body, 13, 13]}
   label: 普說一
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_1a-mulu-2
-    span:
-    - body
-    - 13
-    - 13
+- ref: {seq: 2, marker_id: KR6q0062_M_1a-mulu-2, span: [body, 13, 13]}
   label: 妙圓居士張檢點祖燈請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_1a-mulu-3
-    span:
-    - body
-    - 2573
-    - 2573
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0062_M_1a-mulu-3, span: [body, 2573, 2573]}
   label: 李宣教子由請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_1a-mulu-4
-    span:
-    - body
-    - 5862
-    - 5862
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0062_M_1a-mulu-4, span: [body, 5862, 5862]}
   label: 瑩上座請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_1a-mulu-5
-    span:
-    - body
-    - 8439
-    - 8439
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0062_M_1a-mulu-5, span: [body, 8439, 8439]}
   label: 政信寺如山主請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_1a-mulu-6
-    span:
-    - body
-    - 11178
-    - 11178
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0062_M_1a-mulu-6, span: [body, 11178, 11178]}
   label: 冬至日立監寺請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_1a-mulu-7
-    span:
-    - body
-    - 13275
-    - 13275
+  level: 2
+- ref: {seq: 2, marker_id: KR6q0062_M_1a-mulu-7, span: [body, 13275, 13275]}
   label: 然侍者請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-juan-start
-    span:
-    - body
-    - 0
-    - 22985
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-juan-start, span: [body, 0, 22985]}
   label: 大惠普說卷之一下
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-1, span: [body, 0, 0]}
   label: 黃解元請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-2
-    span:
-    - body
-    - 2357
-    - 2357
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-2, span: [body, 2357, 2357]}
   label: 松林臻長老請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-3
-    span:
-    - body
-    - 5525
-    - 5525
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-3, span: [body, 5525, 5525]}
   label: 盧時用請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-4
-    span:
-    - body
-    - 7731
-    - 7731
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-4, span: [body, 7731, 7731]}
   label: 李善友請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-5
-    span:
-    - body
-    - 10382
-    - 10382
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-5, span: [body, 10382, 10382]}
   label: 淨恭園頭請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-6
-    span:
-    - body
-    - 13649
-    - 13649
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-6, span: [body, 13649, 13649]}
   label: 張縣尉明講主請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-7
-    span:
-    - body
-    - 16287
-    - 16287
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-7, span: [body, 16287, 16287]}
   label: 向通判請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-8
-    span:
-    - body
-    - 18223
-    - 18223
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-8, span: [body, 18223, 18223]}
   label: 張丞相請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-9
-    span:
-    - body
-    - 19686
-    - 19686
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-9, span: [body, 19686, 19686]}
   label: 張龍學侍郎為秦國太夫人請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_1b-mulu-10
-    span:
-    - body
-    - 21020
-    - 21020
+  level: 2
+- ref: {seq: 3, marker_id: KR6q0062_M_1b-mulu-10, span: [body, 21020, 21020]}
   label: 沆州知府王朝議請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-juan-start
-    span:
-    - body
-    - 0
-    - 41645
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-juan-start, span: [body, 0, 41645]}
   label: 大慧普覺禪師普說二
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-1, span: [body, 5, 5]}
   label: 師住明州育王山入院當晚普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-2
-    span:
-    - body
-    - 3024
-    - 3024
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-2, span: [body, 3024, 3024]}
   label: 姜機宜請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-3
-    span:
-    - body
-    - 6827
-    - 6827
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-3, span: [body, 6827, 6827]}
   label: 方經略請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-4
-    span:
-    - body
-    - 9400
-    - 9400
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-4, span: [body, 9400, 9400]}
   label: 蘇宜人請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-5
-    span:
-    - body
-    - 12028
-    - 12028
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-5, span: [body, 12028, 12028]}
   label: 告香普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-6
-    span:
-    - body
-    - 13711
-    - 13711
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-6, span: [body, 13711, 13711]}
   label: 錢承務同眾道友請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-7
-    span:
-    - body
-    - 16144
-    - 16144
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-7, span: [body, 16144, 16144]}
   label: 烏智稱同諸道友請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-8
-    span:
-    - body
-    - 17261
-    - 17261
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-8, span: [body, 17261, 17261]}
   label: 方敷文請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-9
-    span:
-    - body
-    - 19798
-    - 19798
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-9, span: [body, 19798, 19798]}
   label: 方外道友請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-10
-    span:
-    - body
-    - 22268
-    - 22268
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-10, span: [body, 22268, 22268]}
   label: 快然居士請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-11
-    span:
-    - body
-    - 24320
-    - 24320
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-11, span: [body, 24320, 24320]}
   label: 榮安撫請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-12
-    span:
-    - body
-    - 26106
-    - 26106
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-12, span: [body, 26106, 26106]}
   label: 超明海三大師請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-13
-    span:
-    - body
-    - 28900
-    - 28900
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-13, span: [body, 28900, 28900]}
   label: 妙淨居士趙觀使請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-14
-    span:
-    - body
-    - 31171
-    - 31171
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-14, span: [body, 31171, 31171]}
   label: 黃氏道恩請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-15
-    span:
-    - body
-    - 33817
-    - 33817
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-15, span: [body, 33817, 33817]}
   label: 榮侍郎請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-16
-    span:
-    - body
-    - 35117
-    - 35117
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-16, span: [body, 35117, 35117]}
   label: 無相居士請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-17
-    span:
-    - body
-    - 37746
-    - 37746
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-17, span: [body, 37746, 37746]}
   label: 永大師請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0062_M_002-mulu-18
-    span:
-    - body
-    - 39722
-    - 39722
+  level: 2
+- ref: {seq: 4, marker_id: KR6q0062_M_002-mulu-18, span: [body, 39722, 39722]}
   label: 安靜道人李氏請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-juan-start
-    span:
-    - body
-    - 0
-    - 42038
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-juan-start, span: [body, 0, 42038]}
   label: 大慧普覺禪師普說三
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-1, span: [body, 5, 5]}
   label: 方敷文請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-2
-    span:
-    - body
-    - 3766
-    - 3766
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-2, span: [body, 3766, 3766]}
   label: 行者德新請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-3
-    span:
-    - body
-    - 5965
-    - 5965
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-3, span: [body, 5965, 5965]}
   label: 尼慈明大師請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-4
-    span:
-    - body
-    - 9129
-    - 9129
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-4, span: [body, 9129, 9129]}
   label: 建陽劉士隆請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-5
-    span:
-    - body
-    - 10899
-    - 10899
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-5, span: [body, 10899, 10899]}
   label: 劉士隆再請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-6
-    span:
-    - body
-    - 12342
-    - 12342
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-6, span: [body, 12342, 12342]}
   label: 淨達道人請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-7
-    span:
-    - body
-    - 13757
-    - 13757
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-7, span: [body, 13757, 13757]}
   label: 照起二大師請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-8
-    span:
-    - body
-    - 16062
-    - 16062
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-8, span: [body, 16062, 16062]}
   label: 智通居士請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-9
-    span:
-    - body
-    - 18157
-    - 18157
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-9, span: [body, 18157, 18157]}
   label: 上官承務請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-10
-    span:
-    - body
-    - 19228
-    - 19228
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-10, span: [body, 19228, 19228]}
   label: 陳氏法空請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-11
-    span:
-    - body
-    - 21289
-    - 21289
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-11, span: [body, 21289, 21289]}
   label: 張氏孺人請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-12
-    span:
-    - body
-    - 23212
-    - 23212
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-12, span: [body, 23212, 23212]}
   label: 中禪人請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-13
-    span:
-    - body
-    - 25697
-    - 25697
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-13, span: [body, 25697, 25697]}
   label: 覺禪人請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-14
-    span:
-    - body
-    - 26919
-    - 26919
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-14, span: [body, 26919, 26919]}
   label: 剖大師請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-15
-    span:
-    - body
-    - 28806
-    - 28806
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-15, span: [body, 28806, 28806]}
   label: 孟宗丞請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-16
-    span:
-    - body
-    - 31996
-    - 31996
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-16, span: [body, 31996, 31996]}
   label: 虎丘沼長老請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-17
-    span:
-    - body
-    - 33730
-    - 33730
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-17, span: [body, 33730, 33730]}
   label: 楊撫幹請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-18
-    span:
-    - body
-    - 35913
-    - 35913
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-18, span: [body, 35913, 35913]}
   label: 程總幹請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0062_M_003-mulu-19
-    span:
-    - body
-    - 39495
-    - 39495
+  level: 2
+- ref: {seq: 5, marker_id: KR6q0062_M_003-mulu-19, span: [body, 39495, 39495]}
   label: 真空道人慈行請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-juan-start
-    span:
-    - body
-    - 0
-    - 40064
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-juan-start, span: [body, 0, 40064]}
   label: 大慧普覺禪師普說四
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-1
-    span:
-    - body
-    - 5
-    - 5
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-1, span: [body, 5, 5]}
   label: 妙心居士孫通判請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-2
-    span:
-    - body
-    - 3851
-    - 3851
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-2, span: [body, 3851, 3851]}
   label: 湯丞相請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-3
-    span:
-    - body
-    - 6444
-    - 6444
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-3, span: [body, 6444, 6444]}
   label: 高提幹請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-4
-    span:
-    - body
-    - 9091
-    - 9091
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-4, span: [body, 9091, 9091]}
   label: 妙明居士李太尉請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-5
-    span:
-    - body
-    - 10603
-    - 10603
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-5, span: [body, 10603, 10603]}
   label: 湯丞相請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-6
-    span:
-    - body
-    - 12968
-    - 12968
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-6, span: [body, 12968, 12968]}
   label: 喻知縣請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-7
-    span:
-    - body
-    - 14767
-    - 14767
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-7, span: [body, 14767, 14767]}
   label: 行者祖慶請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-8
-    span:
-    - body
-    - 17460
-    - 17460
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-8, span: [body, 17460, 17460]}
   label: 行者德舜請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-9
-    span:
-    - body
-    - 18750
-    - 18750
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-9, span: [body, 18750, 18750]}
   label: 蘇知縣請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-10
-    span:
-    - body
-    - 20900
-    - 20900
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-10, span: [body, 20900, 20900]}
   label: 正禪人請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-11
-    span:
-    - body
-    - 23668
-    - 23668
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-11, span: [body, 23668, 23668]}
   label: 壬午正旦妙明居士李太尉請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-12
-    span:
-    - body
-    - 24734
-    - 24734
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-12, span: [body, 24734, 24734]}
   label: 行者祖竦請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-13
-    span:
-    - body
-    - 26212
-    - 26212
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-13, span: [body, 26212, 26212]}
   label: 隆興元年七月十日思妙禪人請就千僧閣普說
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-14
-    span:
-    - body
-    - 26772
-    - 26772
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-14, span: [body, 26772, 26772]}
   label: 湯丞相請大慧禪師陞座疏語
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-15
-    span:
-    - body
-    - 26887
-    - 26887
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-15, span: [body, 26887, 26887]}
   label: 法語
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-16
-    span:
-    - body
-    - 26895
-    - 26895
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-16, span: [body, 26895, 26895]}
   label: 示沈通判
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-17
-    span:
-    - body
-    - 27564
-    - 27564
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-17, span: [body, 27564, 27564]}
   label: 示王通判(大任)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-18
-    span:
-    - body
-    - 28081
-    - 28081
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-18, span: [body, 28081, 28081]}
   label: 示德之居士
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-19
-    span:
-    - body
-    - 28262
-    - 28262
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-19, span: [body, 28262, 28262]}
   label: 示湛然居士
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-20
-    span:
-    - body
-    - 28441
-    - 28441
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-20, span: [body, 28441, 28441]}
   label: 示幻住道人
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-21
-    span:
-    - body
-    - 28723
-    - 28723
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-21, span: [body, 28723, 28723]}
   label: 示張提刑
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-22
-    span:
-    - body
-    - 31173
-    - 31173
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-22, span: [body, 31173, 31173]}
   label: 示空相道人(淨圓)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-23
-    span:
-    - body
-    - 31440
-    - 31440
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-23, span: [body, 31440, 31440]}
   label: 示了然居士
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-24
-    span:
-    - body
-    - 31811
-    - 31811
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-24, span: [body, 31811, 31811]}
   label: 示妙明居士(黃子餘)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-25
-    span:
-    - body
-    - 32563
-    - 32563
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-25, span: [body, 32563, 32563]}
   label: 示覺明居士(夏運使)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-26
-    span:
-    - body
-    - 33257
-    - 33257
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-26, span: [body, 33257, 33257]}
   label: 示陳縣丞(元霶)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-27
-    span:
-    - body
-    - 33970
-    - 33970
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-27, span: [body, 33970, 33970]}
   label: 示華嚴居士周子充
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-28
-    span:
-    - body
-    - 34240
-    - 34240
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-28, span: [body, 34240, 34240]}
   label: 示湛然居士(趙都監獻之)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-29
-    span:
-    - body
-    - 34420
-    - 34420
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-29, span: [body, 34420, 34420]}
   label: 示了空居士(衛寺丞)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-30
-    span:
-    - body
-    - 34925
-    - 34925
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-30, span: [body, 34925, 34925]}
   label: 示等觀居士(瘳司戶季釋)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-31
-    span:
-    - body
-    - 35575
-    - 35575
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-31, span: [body, 35575, 35575]}
   label: 示妙德居士
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-32
-    span:
-    - body
-    - 35830
-    - 35830
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-32, span: [body, 35830, 35830]}
   label: 示張通判(晉彥)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-33
-    span:
-    - body
-    - 36974
-    - 36974
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-33, span: [body, 36974, 36974]}
   label: 示王主簿(仲隱)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-34
-    span:
-    - body
-    - 37302
-    - 37302
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-34, span: [body, 37302, 37302]}
   label: 示方察推(宋輔)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-35
-    span:
-    - body
-    - 37558
-    - 37558
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-35, span: [body, 37558, 37558]}
   label: 示蘇宣教(少連)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-36
-    span:
-    - body
-    - 38114
-    - 38114
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-36, span: [body, 38114, 38114]}
   label: 示蘇知縣(明甫)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-37
-    span:
-    - body
-    - 38768
-    - 38768
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-37, span: [body, 38768, 38768]}
   label: 示佛照居士(鄭提幹)
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-38
-    span:
-    - body
-    - 39301
-    - 39301
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-38, span: [body, 39301, 39301]}
   label: 示宗一禪人
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-39
-    span:
-    - body
-    - 39559
-    - 39559
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-39, span: [body, 39559, 39559]}
   label: 示璉禪人
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-40
-    span:
-    - body
-    - 39795
-    - 39795
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-40, span: [body, 39795, 39795]}
   label: 示銛遠二禪人
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0062_M_004-mulu-41
-    span:
-    - body
-    - 40064
-    - 40064
+  level: 2
+- ref: {seq: 6, marker_id: KR6q0062_M_004-mulu-41, span: [body, 40064, 40064]}
   label: 卷五上
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0062_M_5a-juan-start
-    span:
-    - body
-    - 0
-    - 21653
+- ref: {seq: 7, marker_id: KR6q0062_M_5a-juan-start, span: [body, 0, 21653]}
   label: 大慧普覺禪師普說上
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0062_M_5a-mulu-1
-    span:
-    - body
-    - 14
-    - 14
+- ref: {seq: 7, marker_id: KR6q0062_M_5a-mulu-1, span: [body, 14, 14]}
   label: 普說二
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0062_M_5a-mulu-2
-    span:
-    - body
-    - 14
-    - 14
+- ref: {seq: 7, marker_id: KR6q0062_M_5a-mulu-2, span: [body, 14, 14]}
   label: 師到雪峯值建菩提會請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0062_M_5a-mulu-3
-    span:
-    - body
-    - 1864
-    - 1864
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0062_M_5a-mulu-3, span: [body, 1864, 1864]}
   label: 定光大師請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0062_M_5a-mulu-4
-    span:
-    - body
-    - 5399
-    - 5399
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0062_M_5a-mulu-4, span: [body, 5399, 5399]}
   label: 傳菴主請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0062_M_5a-mulu-5
-    span:
-    - body
-    - 6561
-    - 6561
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0062_M_5a-mulu-5, span: [body, 6561, 6561]}
   label: 黃德用請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0062_M_5a-mulu-6
-    span:
-    - body
-    - 10098
-    - 10098
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0062_M_5a-mulu-6, span: [body, 10098, 10098]}
   label: 秦國太夫人請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0062_M_5a-mulu-7
-    span:
-    - body
-    - 15062
-    - 15062
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0062_M_5a-mulu-7, span: [body, 15062, 15062]}
   label: 劉侍郎親書華嚴經施師仍請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 7
-    marker_id: KR6q0062_M_5a-mulu-8
-    span:
-    - body
-    - 16573
-    - 16573
+  level: 2
+- ref: {seq: 7, marker_id: KR6q0062_M_5a-mulu-8, span: [body, 16573, 16573]}
   label: 錢計議請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0062_M_5b-juan-start
-    span:
-    - body
-    - 0
-    - 14687
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0062_M_5b-juan-start, span: [body, 0, 14687]}
   label: 大慧普覺禪師普說下
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0062_M_5b-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 8, marker_id: KR6q0062_M_5b-mulu-1, span: [body, 0, 0]}
   label: 傅經幹請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0062_M_5b-mulu-2
-    span:
-    - body
-    - 2447
-    - 2447
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0062_M_5b-mulu-2, span: [body, 2447, 2447]}
   label: 悅禪人請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0062_M_5b-mulu-3
-    span:
-    - body
-    - 5134
-    - 5134
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0062_M_5b-mulu-3, span: [body, 5134, 5134]}
   label: 禮侍者斷七請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0062_M_5b-mulu-4
-    span:
-    - body
-    - 8080
-    - 8080
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0062_M_5b-mulu-4, span: [body, 8080, 8080]}
   label: 新淦縣眾官請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0062_M_5b-mulu-5
-    span:
-    - body
-    - 9425
-    - 9425
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0062_M_5b-mulu-5, span: [body, 9425, 9425]}
   label: 錢計議請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0062_M_5b-mulu-6
-    span:
-    - body
-    - 11688
-    - 11688
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0062_M_5b-mulu-6, span: [body, 11688, 11688]}
   label: 鄭成忠請普說
   type: mulu
-  level: 1
-- ref:
-    seq: 8
-    marker_id: KR6q0062_M_5b-mulu-7
-    span:
-    - body
-    - 13757
-    - 13757
+  level: 2
+- ref: {seq: 8, marker_id: KR6q0062_M_5b-mulu-7, span: [body, 13757, 13757]}
   label: 孟郡王請普說
   type: mulu
-  level: 1
-hash: sha256:9df8f176649a7148efeb0bdbd1e92a0ce5ec558090d72663c76762587bca0f2b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+  level: 2
+hash: sha256:708593837910008c698168c59b9503437c0ec7ebf6d2d17340b9c0518f2049e7

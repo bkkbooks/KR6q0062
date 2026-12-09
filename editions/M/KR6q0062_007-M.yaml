@@ -8,14 +8,14 @@ body:
   hash: sha256:e82f6b0fccd9a0279a7a52f5a81c77b32cff0112c53b2b7c7310fe77ecfbbb30
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大慧普覺禪師普說上, id: KR6q0062_M_5a-juan-start, juan_n: 5a, jhead: 大慧普覺禪師普說上}
-  - {type: 其他, offset: 14, content: 普說二, id: KR6q0062_M_5a-mulu-1, level: '1'}
-  - {type: 其他, offset: 14, content: 師到雪峯值建菩提會請普說, id: KR6q0062_M_5a-mulu-2, level: '2'}
-  - {type: 其他, offset: 1864, content: 定光大師請普說, id: KR6q0062_M_5a-mulu-3, level: '2'}
-  - {type: 其他, offset: 5399, content: 傳菴主請普說, id: KR6q0062_M_5a-mulu-4, level: '2'}
-  - {type: 其他, offset: 6561, content: 黃德用請普說, id: KR6q0062_M_5a-mulu-5, level: '2'}
-  - {type: 其他, offset: 10098, content: 秦國太夫人請普說, id: KR6q0062_M_5a-mulu-6, level: '2'}
-  - {type: 其他, offset: 15062, content: 劉侍郎親書華嚴經施師仍請普說, id: KR6q0062_M_5a-mulu-7, level: '2'}
-  - {type: 其他, offset: 16573, content: 錢計議請普說, id: KR6q0062_M_5a-mulu-8, level: '2'}
+  - {type: 'cbeta:mulu', offset: 14, content: 普說二, id: KR6q0062_M_5a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14, content: 師到雪峯值建菩提會請普說, id: KR6q0062_M_5a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1864, content: 定光大師請普說, id: KR6q0062_M_5a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5399, content: 傳菴主請普說, id: KR6q0062_M_5a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6561, content: 黃德用請普說, id: KR6q0062_M_5a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10098, content: 秦國太夫人請普說, id: KR6q0062_M_5a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15062, content: 劉侍郎親書華嚴經施師仍請普說, id: KR6q0062_M_5a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16573, content: 錢計議請普說, id: KR6q0062_M_5a-mulu-8, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 21653, content: 大慧普覺禪師普說上終, id: KR6q0062_M_5a-juan-end, juan_n: 5a, jhead: 大慧普覺禪師普說上終}
 metadata:
   title: 大慧普覺禪師普說
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/M/M59/M59n1540.xml
     old_id: M59n1540
-hash: sha256:ae81639229d77316217b17d18f3d1642b23fb1573d9e64ed671a928aad91dfd8
+hash: sha256:37991042bf39c274bee6e2aa8ad71b0d833d35b118e3181229c17cbb04fe8fb9
